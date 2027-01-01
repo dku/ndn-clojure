@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --outfile=public/bundle.js"
+  },
+  "dependencies": {
+    "@ndn/endpoint": "latest",
+    "@ndn/keychain": "^0.0.20260427",
+    "@ndn/packet": "latest",
+    "@ndn/util": "latest",
+    "@ndn/ws-transport": "latest"
+  },
+  "devDependencies": {
+    "esbuild": "latest"
+  }
+}

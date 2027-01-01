@@ -1,0 +1,3 @@
+hello from Clojure over NDN
+version=v1798733217685
+interest=/spike/clj/v1798733217685

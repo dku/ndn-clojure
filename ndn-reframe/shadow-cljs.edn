@@ -1,0 +1,13 @@
+{:source-paths ["src"]
+ ;; npm packages come from package.json (already npm-installed). The @ndn/*
+ ;; packages ship ESM with main=node / module=browser; fix-ndn.cjs sets the
+ ;; "browser" field to the browser entry, which shadow honors.
+ :builds
+ {:app {:target :browser
+        :output-dir "public/js"
+        :asset-path "/reframe/js"
+        :modules {:main {:init-fn ndn-reframe.app/init}}
+        ;; NDNts interop happens via the esbuild runtime bundle (globals), so
+        ;; :simple optimization is safe here; advanced mode aliases namespace
+        ;; objects ({}.Pd) which broke the window hooks.
+        :release {:compiler-options {:optimizations :simple}}}}}

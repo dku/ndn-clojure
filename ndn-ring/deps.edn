@@ -1,0 +1,10 @@
+{:paths ["src" "examples"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}
+        icn-clj/icn-clj {:local/root "../icn-clj"}
+        metosin/reitit {:mvn/version "0.7.2"}
+        ring/ring-core {:mvn/version "1.13.0"}
+        ring/ring-jetty-adapter {:mvn/version "1.13.0"}}
+ :aliases
+ {:test {:extra-paths ["test"]
+         :main-opts ["-m" "ndn-ring.test-runner"]}
+  :demo {:main-opts ["-m" "demo"]}}}

@@ -1,0 +1,15 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}}
+ :aliases
+ {:test {:extra-paths ["test"]
+         :main-opts ["-m" "clj-ndn.test-runner"]}
+  :seg-producer {:extra-paths ["examples"]
+                 :main-opts ["-m" "segmented-producer"]}
+  :seg-check {:extra-paths ["examples"]
+              :main-opts ["-m" "segmented-check"]}
+  :stream-check {:extra-paths ["examples"]
+                 :main-opts ["-m" "stream-check"]}
+  :chain-producer {:extra-paths ["examples"]
+                   :main-opts ["-m" "chain-producer"]}
+  :chain-check {:extra-paths ["examples"]
+                :main-opts ["-m" "chain-check"]}}}

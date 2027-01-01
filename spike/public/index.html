@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NDN Day 1 Spike</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0f1419;
+      color: #e6edf3;
+      font: 15px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    main { max-width: 860px; margin: 0 auto; padding: 36px 24px 64px; }
+    h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -0.02em; }
+    .sub { color: #8b949e; margin: 0 0 24px; }
+    .card {
+      border: 1px solid #30363d;
+      background: #161b22;
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .row { display: flex; gap: 16px; padding: 4px 0; }
+    .row span { width: 96px; color: #8b949e; flex: none; }
+    code { color: #79c0ff; }
+    strong[data-state="ok"] { color: #3fb950; }
+    strong[data-state="err"] { color: #f85149; }
+    strong[data-state="wait"] { color: #d29922; }
+    button {
+      appearance: none;
+      border: 1px solid #2f81f7;
+      background: #1f6feb;
+      color: white;
+      border-radius: 8px;
+      padding: 9px 16px;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.5; cursor: default; }
+    pre {
+      margin: 18px 0 0;
+      padding: 16px 18px;
+      min-height: 220px;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      background: #0d1117;
+      color: #c9d1d9;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+    .hint { color: #8b949e; font-size: 13px; margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>NDN Day 1 Spike</h1>
+    <p class="sub">Browser → NDNd WebSocket → NDN Data, with no HTTP API.</p>
+
+    <div class="card">
+      <div class="row"><span>Forwarder</span><code id="ws-url">ws://127.0.0.1:19696</code></div>
+      <div class="row"><span>Name</span><code id="name">/spike/hello</code></div>
+      <div class="row"><span>Key</span><code id="key">none</code></div>
+      <div class="row"><span>Status</span><strong id="status" data-state="wait">connecting...</strong></div>
+    </div>
+
+    <button id="fetch" disabled>Fetch twice</button>
+    <p class="hint">The first fetch should miss the forwarder's content store; the second should hit it. Add <code>?key=&lt;64-hex&gt;</code> to pin the raw Ed25519 public key, or <code>?trust=/spike/clj/KEY/&lt;key-id&gt;</code> to fetch and validate the producer's certificate first and enforce its KeyLocator policy.</p>
+    <pre id="log"></pre>
+  </main>
+  <script type="module" src="bundle.js"></script>
+</body>
+</html>

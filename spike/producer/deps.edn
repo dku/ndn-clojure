@@ -1,0 +1,4 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.4"}
+        icn-clj/icn-clj {:local/root "../../icn-clj"}}
+ :aliases {:run {:main-opts ["-m" "spike.producer"]}}}

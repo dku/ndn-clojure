@@ -1,0 +1,23 @@
+# Build artifacts and local state
+node_modules/
+.cpcache/
+.shadow-cljs/
+.cljs_node_repl/
+.clj-kondo/
+target/
+.DS_Store
+
+# built browser bundles (rebuild with scripts/build-demos.sh)
+*/public/js/
+spike/public/bundle.js
+spike/public/corkboard/
+spike/public/reframe/
+
+# runtime state
+*.log
+*.pid
+ndnd.sock
+spike/payload*.txt
+spike/chain-anchor.txt
+spike/consume.out
+spike/bench/results/

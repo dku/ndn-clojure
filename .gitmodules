@@ -1,0 +1,3 @@
+[submodule "icn-clj"]
+	path = icn-clj
+	url = https://github.com/dku/icn-clj
