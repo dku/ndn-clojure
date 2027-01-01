@@ -30,8 +30,8 @@ root if you want to look at it).
 ## Quick start
 
 ```bash
-git clone --recurse-submodules https://github.com/dku/ndn-clojure.git
-cd ndn-clojure
+git clone --recurse-submodules https://github.com/dku/icn-clj-web.git
+cd icn-clj-web
 
 # build the three browser demos (needs npm + clojure; deploy into spike/public)
 scripts/build-demos.sh
