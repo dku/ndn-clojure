@@ -23,8 +23,8 @@ The full picture, with code examples and browser screenshots, is
 | `docs/` | Screenshots used by the stack document |
 | `scripts/` | `build-demos.sh`: build and deploy the browser demos into `spike/public/` |
 
-`clj-ndn/` is not part of the framework repository: it was the superseded
-scaffold that became `icn-clj`.
+`clj-ndn/` is the historical scaffold that became `icn-clj`; it is kept for
+reference but superseded (use `icn-clj` for new work).
 
 ## Quick start
 

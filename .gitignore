@@ -21,3 +21,4 @@ spike/payload*.txt
 spike/chain-anchor.txt
 spike/consume.out
 spike/bench/results/
+clj-ndn/
