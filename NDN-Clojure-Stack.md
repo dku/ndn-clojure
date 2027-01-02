@@ -396,5 +396,6 @@ timeout/error path, or pass a wrong trust key to fail the bootstrap.
 - Ring adapter: `ndn-ring/` (`demo.sh`)
 - re-frame effects: `ndn-reframe/` (`npm run build`, then `spike/public/reframe/`)
 - Complete app (shared-logic demo): `corkboard/` (`-M:cork-server`, `npm run build`, then `spike/public/corkboard/`)
+- Technical report (design, examples, verification): `TECH-REPORT.md`
 - Everything together: [github.com/dku/icn-clj-web](https://github.com/dku/icn-clj-web) (the work root is the repo; `icn-clj` is a submodule; `scripts/build-demos.sh` builds and deploys the browser demos)
 - This document: `NDN-Clojure-Stack.md` with `docs/images/`

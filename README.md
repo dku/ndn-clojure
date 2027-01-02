@@ -9,7 +9,9 @@ demo application (`corkboard`), and a browser spike against a real forwarder
 
 The full picture, with code examples and browser screenshots, is
 [NDN-Clojure-Stack.md](NDN-Clojure-Stack.md); the feasibility assessment is
-[NDN-Clojure-Feasibility.md](NDN-Clojure-Feasibility.md).
+[NDN-Clojure-Feasibility.md](NDN-Clojure-Feasibility.md). A self-contained
+[technical report](TECH-REPORT.md) describes the design with examples and
+reports the verification results.
 
 ## Components
 
